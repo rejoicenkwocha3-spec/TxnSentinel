@@ -108,8 +108,8 @@ grant execute on function public.admin_activate_subscription(uuid) to authentica
 create or replace function public.admin_pending_subscriptions() returns table (id uuid, email text, plan text, payment_reference text, created_at timestamptz)
 language plpgsql security definer set search_path = public as $$
 begin
-  if not exists (select 1 from public.ts_admins where email = auth.jwt()->>'email') then raise exception 'not authorised'; end if;
-  return query select s.id, p.email, s.plan, s.payment_reference, s.created_at from public.ts_subscriptions s join auth.users p on p.id = s.user_id where s.status = 'pending' order by s.created_at;
+  if not exists (select 1 from public.ts_admins a where a.email = auth.jwt()->>'email') then raise exception 'not authorised'; end if;
+  return query select s.id, p.email::text, s.plan, s.payment_reference, s.created_at from public.ts_subscriptions s join auth.users p on p.id = s.user_id where s.status = 'pending' order by s.created_at;
 end $$;
 revoke all on function public.admin_pending_subscriptions() from public, anon;
 grant execute on function public.admin_pending_subscriptions() to authenticated;
