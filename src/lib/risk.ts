@@ -1,6 +1,7 @@
 import { z } from "zod";
 
 export const HIGH_RISK = ["IR", "KP", "SY", "MM", "AF", "YE", "VE", "CU", "SD", "LY"];
+const bool = z.preprocess((v) => (typeof v === "string" ? ["true", "1", "yes", "y"].includes(v.trim().toLowerCase()) : v), z.boolean());
 export const txSchema = z.object({
   external_id: z.string().max(80).optional().nullable(),
   amount: z.coerce.number().positive().max(1e12),
@@ -11,8 +12,8 @@ export const txSchema = z.object({
   ip_country: z.string().length(2).transform((s) => s.toUpperCase()).optional().nullable().or(z.literal("").transform(() => null)),
   channel: z.enum(["transfer", "card", "crypto", "cash", "wallet"]).default("transfer"),
   device: z.enum(["trusted", "unknown", "emulator"]).default("trusted"),
-  vpn: z.coerce.boolean().optional().default(false),
-  new_beneficiary: z.coerce.boolean().default(false),
+  vpn: bool.optional().default(false),
+  new_beneficiary: bool.default(false),
   occurred_at: z.string().datetime().optional(),
 });
 export type TxInput = z.infer<typeof txSchema>;
