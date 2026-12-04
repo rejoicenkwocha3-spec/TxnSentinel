@@ -1,0 +1,5 @@
+import { Shell } from "@/components/Shell"; import { Hero, CtaBand } from "@/components/PageParts";
+export const metadata = { title: "Research | TxnSentinel" };
+const r = [["Structuring and smurfing", "Why repeated just-under-threshold transfers remain a leading AML signal and how to detect them."], ["Mule accounts and rapid in–out flows", "Identifying accounts that receive and forward funds within minutes."], ["Authorised push payment scams", "Behavioural cues that separate coerced payments from genuine ones."], ["Explainability in risk scoring", "Why transparent signals build analyst trust and satisfy audit."]];
+export default () => <Shell><Hero kicker="Research" title="Insight into modern financial crime" sub="Our notes on the typologies and controls shaping risk operations." cta={false} />
+  <section className="wrap grid gap-5 py-20 md:grid-cols-2">{r.map(([a, b]) => <article key={a} className="card"><h3 className="text-2xl font-semibold">{a}</h3><p className="mt-3 text-lg text-forest-500">{b}</p></article>)}</section><CtaBand /></Shell>;

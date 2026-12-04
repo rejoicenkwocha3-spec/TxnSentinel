@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap");
+@tailwind base; @tailwind components; @tailwind utilities;
+html { scroll-behavior: smooth; }
+body { @apply bg-white text-forest font-sans antialiased; }
+@layer components {
+  .btn-lime { @apply inline-flex items-center gap-2 rounded-lg bg-lime px-5 py-3 font-semibold text-forest transition hover:brightness-95; }
+  .btn-dark { @apply inline-flex items-center gap-2 rounded-lg bg-forest px-5 py-3 font-semibold text-white transition hover:bg-forest-700; }
+  .btn-line { @apply inline-flex items-center justify-center gap-2 rounded-lg border border-forest px-5 py-3 font-semibold transition hover:bg-forest hover:text-white; }
+  .wrap { @apply mx-auto w-full max-w-[1200px] px-5 md:px-8; }
+  .h-display { @apply text-[2.6rem] font-semibold leading-[1.05] tracking-tight md:text-6xl; }
+  .h-section { @apply text-3xl font-semibold leading-tight tracking-tight md:text-5xl; }
+  .field { @apply w-full rounded-lg border border-forest/20 bg-white px-4 py-3 outline-none transition focus:border-forest focus:ring-2 focus:ring-lime; }
+  .card { @apply rounded-3xl bg-mist p-6; }
+}
