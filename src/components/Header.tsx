@@ -9,12 +9,12 @@ export function Header() {
   const [dd, setDd] = useState<string | null>(null);
   return (
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur" onMouseLeave={() => setDd(null)}>
-      <div className="wrap flex h-[76px] items-center justify-between gap-4">
-        <Link href="/" aria-label="TxnSentinel home"><Logo /></Link>
-        <nav className="hidden rounded-xl bg-mist px-2 py-2 lg:flex" aria-label="Main">
+      <div className="mx-auto flex h-[76px] w-full max-w-[1600px] items-center justify-between gap-3 px-5 xl:px-10">
+        <Link href="/" aria-label="TxnSentinel home"><Logo size={30} /></Link>
+        <nav className="hidden rounded-xl bg-mist px-2 py-2 min-[900px]:flex" aria-label="Main">
           {nav.map((n) => (
             <div key={n.label} className="relative" onMouseEnter={() => setDd(n.items.length ? n.label : null)}>
-              <Link href={n.href} className="block rounded-lg px-3 py-2 text-[15px] font-semibold text-forest-500 transition hover:text-forest">{n.label}</Link>
+              <Link href={n.href} className="block whitespace-nowrap rounded-lg px-2 py-2 text-[14px] font-semibold xl:px-3 xl:text-[15px] text-forest-500 transition hover:text-forest">{n.label}</Link>
               {dd === n.label && (
                 <div className="absolute left-0 top-full w-[420px] pt-3">
                   <div className="rounded-2xl border border-forest/10 bg-white p-3 shadow-xl">
@@ -30,18 +30,18 @@ export function Header() {
             </div>
           ))}
         </nav>
-        <div className="hidden items-center gap-5 lg:flex">
-          <span className="font-semibold">EN</span>
-          <Link href="/pricing" className="font-semibold">Pricing</Link>
+        <div className="hidden items-center gap-3 whitespace-nowrap min-[900px]:flex xl:gap-5">
+          <span className="flex items-center gap-4 font-semibold"><span className="hidden items-center gap-4 xl:flex">EN <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" strokeWidth="2"><path d="M1 1l5 5 5-5"/></svg></span><svg aria-label="Search" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span>
+          <Link href="/pricing" className="hidden font-semibold xl:block">Pricing</Link>
           <Link href="/login" className="font-semibold">Sign in</Link>
-          <Link href="/signup" className="btn-lime">Get started</Link>
+          <Link href="/signup" className="btn-lime !px-4 xl:!px-5">Get started</Link>
         </div>
-        <button className="lg:hidden" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}>
+        <button className="min-[900px]:hidden" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}>
           <span className="block h-0.5 w-6 bg-forest" /><span className="mt-1.5 block h-0.5 w-6 bg-forest" /><span className="mt-1.5 block h-0.5 w-6 bg-forest" />
         </button>
       </div>
       {open && (
-        <div className="max-h-[80vh] overflow-auto border-t border-forest/10 bg-white px-5 pb-6 lg:hidden">
+        <div className="max-h-[80vh] overflow-auto border-t border-forest/10 bg-white px-5 pb-6 min-[900px]:hidden">
           {nav.map((n) => (
             <div key={n.label} className="border-b border-forest/10 py-3">
               <Link href={n.href} onClick={() => setOpen(false)} className="text-lg font-semibold">{n.label}</Link>

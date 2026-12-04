@@ -2,8 +2,8 @@ import Link from "next/link";
 import type { Page } from "@/lib/site";
 export function Hero({ kicker, title, sub, cta = true }: { kicker?: string; title: string; sub: string; cta?: boolean }) {
   return (
-    <section className="wrap pb-6">
-      <div className="relative overflow-hidden rounded-[2rem] bg-forest px-8 py-20 text-white md:px-14 md:py-28">
+    <section className="bleed pb-6">
+      <div className="relative overflow-hidden rounded-[2rem] bg-forest px-8 py-20 text-white md:px-[9%] md:py-28">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_80%_20%,#7d8f62_0,transparent_55%)] opacity-80" />
         <div className="relative max-w-3xl">
           {kicker && <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-lime">{kicker}</p>}

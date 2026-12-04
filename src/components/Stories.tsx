@@ -8,12 +8,12 @@ const stories = [
 ];
 export function Stories() {
   const r = useRef<HTMLDivElement>(null);
-  const go = (d: number) => r.current?.scrollBy({ left: d * 700, behavior: "smooth" });
+  const go = (d: number) => r.current?.scrollBy({ left: d * (r.current?.clientWidth ?? 700) * 0.95, behavior: "smooth" });
   return (
     <>
-      <div ref={r} className="wrap flex snap-x gap-5 overflow-x-auto pb-4 [scrollbar-width:none]">
+      <div ref={r} className="mx-auto flex w-full snap-x gap-5 overflow-x-auto pb-4 pl-5 md:w-[min(1440px,82%)] md:pl-0 [scrollbar-width:none]">
         {stories.map((s) => (
-          <div key={s.tag} className={`relative flex min-h-[420px] w-[88%] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-[2rem] bg-gradient-to-br ${s.g} p-8 text-white md:w-[780px] md:flex-row`}>
+          <div key={s.tag} className={`relative flex min-h-[420px] w-[92%] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-[2rem] bg-gradient-to-br ${s.g} p-8 text-white md:min-h-[520px] md:w-[96%] md:flex-row md:p-12`}>
             <div className="max-w-sm">
               <span className="rounded-full border border-white/50 px-3 py-1 text-sm">{s.tag}</span>
               <p className="mt-6 text-3xl font-semibold leading-tight md:text-4xl">{s.q}</p>

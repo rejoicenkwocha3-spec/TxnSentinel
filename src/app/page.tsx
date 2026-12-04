@@ -26,20 +26,20 @@ export default function Home() {
   return (
     <Shell>
       {/* Hero */}
-      <section className="wrap pb-6">
+      <section className="bleed pb-6">
         <div className="relative overflow-hidden rounded-[2rem] bg-forest text-white">
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_75%_30%,#7d8f62_0,transparent_55%),radial-gradient(ellipse_at_10%_90%,#0e1405_0,transparent_60%)] opacity-90" />
           <div className="absolute right-[8%] top-10 hidden h-64 w-64 rounded-full bg-lime/20 blur-3xl md:block" />
-          <div className="relative grid min-h-[620px] gap-10 p-8 md:p-14 lg:grid-cols-[1.1fr_0.9fr]">
+          <div className="relative grid min-h-[620px] gap-10 p-8 md:px-[9%] md:py-14 min-[900px]:grid-cols-[1.1fr_0.9fr]">
             <div className="flex flex-col justify-end pb-4">
-              <h1 className="h-display md:text-[4.4rem]">Agentic AI built to keep the world&apos;s money moving safely</h1>
+              <h1 className="h-display md:!text-[clamp(2.6rem,5.3vw,5rem)]">Agentic AI built to keep the world&apos;s money moving safely</h1>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/90">From global banks to emerging fintechs, stop fraud and financial crime in real time, with scoring that catches risk and an AI agent that helps your teams act and respond faster.</p>
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link href="/signup" className="btn-lime">Get started <span>›</span></Link>
                 <Link href="/login" className="inline-flex items-center rounded-lg border border-white/50 px-5 py-3 font-semibold hover:bg-white/10">Sign in</Link>
               </div>
             </div>
-            <div className="flex items-end lg:justify-end">
+            <div className="flex items-end min-[900px]:justify-end">
               <div className="w-full max-w-[430px] rounded-3xl bg-white p-2 text-forest shadow-2xl">
                 <div className="relative grid h-52 place-items-center rounded-2xl bg-[#1d2a07]">
                   <div className="absolute inset-y-4 left-1/2 w-28 -translate-x-1/2 rounded-lg bg-white/90 p-2 text-[7px] leading-tight text-forest-500">Warden<br />You can review case data for your audit…<br />1. Filter alerts<br />2. Export results</div>
@@ -119,6 +119,7 @@ export default function Home() {
       {/* Proven AI */}
       <section className="bg-mist py-24">
         <div className="wrap">
+          <svg className="mx-auto mb-10 h-12 w-14 text-forest" viewBox="0 0 56 48" fill="currentColor" aria-hidden><path d="M2 40c14-2 26-10 34-24l-9 1 12-14 11 16-9-1C32 36 18 44 2 40z"/></svg>
           <h2 className="mx-auto max-w-4xl text-center text-4xl font-semibold leading-tight tracking-tight md:text-6xl">Proven risk controls, now backed by an AI agent that keeps you focused on what really matters.</h2>
           <div className="mt-16 grid items-start gap-10 lg:grid-cols-2">
             <Accordion items={proven} />
