@@ -4,10 +4,10 @@ export default {
   theme: {
     extend: {
       colors: {
-        forest: { DEFAULT: "#262f10", 900: "#1c230b", 700: "#3a4620", 500: "#6b7a52" },
-        lime: { DEFAULT: "#b8fc80", 200: "#e3f9d3", 100: "#eefbe3" },
-        mist: "#f2f5f3",
-        sage: "#dfe3cd",
+        forest: { DEFAULT: "#15153f", 900: "#0e0e2b", 700: "#2a2a6b", 500: "#6a6a9a" },
+        lime: { DEFAULT: "#a794ff", 200: "#e6e1ff", 100: "#f1eeff" },
+        mist: "#f3f2fb",
+        sage: "#dcdaf0",
         brand: { DEFAULT: "#2d1fa8", dark: "#15153f" },
       },
       fontFamily: { sans: ['"Instrument Sans"', "ui-sans-serif", "system-ui", "sans-serif"] },

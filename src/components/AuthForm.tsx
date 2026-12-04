@@ -92,7 +92,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
         </div>
       </div>
       <div className="relative hidden overflow-hidden bg-forest lg:block">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,#b8fc80_0,transparent_45%),radial-gradient(circle_at_80%_80%,#6b7a52_0,transparent_50%)] opacity-60" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,#a794ff_0,transparent_45%),radial-gradient(circle_at_80%_80%,#4027c1_0,transparent_50%)] opacity-60" />
         <div className="relative flex h-full flex-col justify-end p-14 text-white">
           <p className="text-4xl font-semibold leading-tight">Keep the world&apos;s money moving safely.</p>
           <p className="mt-4 max-w-md text-white/70">Real-time fraud and AML screening, case management and an AI analyst, in one workspace.</p>

@@ -2,9 +2,9 @@
 import Link from "next/link";
 import { useRef } from "react";
 const stories = [
-  { tag: "Scenario · Retail bank", q: "“Catch complex fraud scenarios before funds leave”", pts: ["Velocity and amount rules", "Explainable scores", "Fewer manual reviews"], g: "from-[#7d8f62] to-[#2f3a18]" },
-  { tag: "Scenario · Fintech", q: "“Stand up production controls in a day”", pts: ["API-first screening", "CSV backfill", "Rules without code"], g: "from-[#1c230b] to-[#4b5a2c]" },
-  { tag: "Scenario · Payment processor", q: "“Spot mule accounts moving money fast”", pts: ["Rapid in–out detection", "Structuring alerts", "Case-ready evidence"], g: "from-[#3a4620] to-[#9fb57a]" },
+  { tag: "Scenario · Retail bank", q: "“Catch complex fraud scenarios before funds leave”", pts: ["Velocity and amount rules", "Explainable scores", "Fewer manual reviews"], g: "from-[#5a45d6] to-[#1d1d5e]" },
+  { tag: "Scenario · Fintech", q: "“Stand up production controls in a day”", pts: ["API-first screening", "CSV backfill", "Rules without code"], g: "from-[#0e0e2b] to-[#2d2a8a]" },
+  { tag: "Scenario · Payment processor", q: "“Spot mule accounts moving money fast”", pts: ["Rapid in–out detection", "Structuring alerts", "Case-ready evidence"], g: "from-[#2a2a6b] to-[#8a78ee]" },
 ];
 export function Stories() {
   const r = useRef<HTMLDivElement>(null);

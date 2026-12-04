@@ -28,7 +28,7 @@ export default function Home() {
       {/* Hero */}
       <section className="bleed pb-6">
         <div className="relative overflow-hidden rounded-[2rem] bg-forest text-white">
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_75%_30%,#7d8f62_0,transparent_55%),radial-gradient(ellipse_at_10%_90%,#0e1405_0,transparent_60%)] opacity-90" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_75%_30%,#5a45d6_0,transparent_55%),radial-gradient(ellipse_at_10%_90%,#080820_0,transparent_60%)] opacity-90" />
           <div className="absolute right-[8%] top-10 hidden h-64 w-64 rounded-full bg-lime/20 blur-3xl md:block" />
           <div className="relative grid min-h-[620px] gap-10 p-8 md:px-[9%] md:py-14 min-[900px]:grid-cols-[1.1fr_0.9fr]">
             <div className="flex flex-col justify-end pb-4">
@@ -41,7 +41,7 @@ export default function Home() {
             </div>
             <div className="flex items-end min-[900px]:justify-end">
               <div className="w-full max-w-[430px] rounded-3xl bg-white p-2 text-forest shadow-2xl">
-                <div className="relative grid h-52 place-items-center rounded-2xl bg-[#1d2a07]">
+                <div className="relative grid h-52 place-items-center rounded-2xl bg-[#1a1a52]">
                   <div className="absolute inset-y-4 left-1/2 w-28 -translate-x-1/2 rounded-lg bg-white/90 p-2 text-[7px] leading-tight text-forest-500">Warden<br />You can review case data for your audit…<br />1. Filter alerts<br />2. Export results</div>
                   <Link href="/platform/sentinel-agent" aria-label="Meet Warden" className="relative grid h-16 w-16 place-items-center rounded-full bg-black/60 text-3xl text-white">▶</Link>
                 </div>
@@ -93,7 +93,7 @@ export default function Home() {
           <div className="mt-14 grid gap-5 md:grid-cols-3">
             {stats.map(([a, b]) => (
               <div key={a} className="relative min-h-[300px] overflow-hidden rounded-3xl bg-sage/60 p-8">
-                <div className="absolute inset-x-0 top-0 h-1/2 bg-[radial-gradient(circle_at_30%_0,#ffb3e6_0,transparent_50%),radial-gradient(circle_at_80%_20%,#b8fc80_0,transparent_45%),radial-gradient(circle_at_60%_60%,#b9c6ff_0,transparent_45%)] opacity-90" />
+                <div className="absolute inset-x-0 top-0 h-1/2 bg-[radial-gradient(circle_at_30%_0,#ffb3e6_0,transparent_50%),radial-gradient(circle_at_80%_20%,#a794ff_0,transparent_45%),radial-gradient(circle_at_60%_60%,#b9c6ff_0,transparent_45%)] opacity-90" />
                 <p className="relative text-5xl font-semibold leading-tight">{a}</p>
                 <p className="relative mt-3 text-3xl font-semibold leading-tight">{b}</p>
               </div>
@@ -123,7 +123,7 @@ export default function Home() {
           <h2 className="mx-auto max-w-4xl text-center text-4xl font-semibold leading-tight tracking-tight md:text-6xl">Proven risk controls, now backed by an AI agent that keeps you focused on what really matters.</h2>
           <div className="mt-16 grid items-start gap-10 lg:grid-cols-2">
             <Accordion items={proven} />
-            <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#d7e3c4] via-[#9fb57a] to-[#3a4620]">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#d9d3fb] via-[#8a78ee] to-[#2a2a6b]">
               <div className="absolute inset-x-8 bottom-8 rounded-2xl bg-white/90 p-5 shadow-xl">
                 <p className="text-xs font-semibold uppercase tracking-wide text-forest-500">Warden · case summary</p>
                 <p className="mt-2 text-sm leading-relaxed">Three transfers of 9,400 USD within 40 minutes to a new beneficiary in a high-risk corridor. Pattern is consistent with structuring. Recommend: escalate to AML review.</p>
@@ -140,7 +140,7 @@ export default function Home() {
             <h2 className="text-4xl font-semibold leading-tight md:text-5xl">We don&apos;t just defend, we dominate the threat landscape.</h2>
             <Link href="/signup" className="btn-lime mt-10">Get started ›</Link>
           </div>
-          <div className="min-h-[260px] bg-[radial-gradient(circle_at_60%_40%,#b8fc80_0,#6b7a52_35%,#1c230b_75%)]" />
+          <div className="min-h-[260px] bg-[radial-gradient(circle_at_60%_40%,#a794ff_0,#4027c1_35%,#0e0e2b_75%)]" />
         </div>
       </section>
     </Shell>
